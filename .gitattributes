@@ -1,5 +1,0 @@
-# Force GitHub to count files in solutions directory
-solutions/* linguist-vendored=false
-
-# Force GitHub to treat sql as detectable code
-*.sql linguist-detectable=true
